@@ -1,0 +1,9 @@
+name: seg-6
+on:
+  workflow_dispatch:
+jobs:
+  job01:
+    runs-on: ubuntu-latest
+    steps:
+      - name: welcome steps
+        run: echo "welcome to the very first workflow"
